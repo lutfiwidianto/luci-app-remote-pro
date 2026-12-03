@@ -1,5 +1,5 @@
 {
-  "version": "1.0.1",
+  "version": "1.0.2",
   "ipk_url": "https://github.com/lutfiwidianto/luci-app-remote-pro/raw/main/luci-app-remote-pro_1.0.0_aarch64_generic.ipk",
-  "changelog": "Auto-update UI 1-klik, LuCI session guard Terminal (/ttyd/), Trial 2 Hari anti-crack & proteksi anti-bruteforce."
+  "changelog": "Multi-domain support (.wush.my.id, .owrtku.my.id, .wrtku.my.id)."
 }
