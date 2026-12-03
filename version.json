@@ -1,5 +1,5 @@
 {
-  "version": "1.0.4",
+  "version": "1.0.5",
   "ipk_url": "https://github.com/lutfiwidianto/luci-app-remote-pro/raw/main/luci-app-remote-pro_1.0.0_aarch64_generic.ipk",
-  "changelog": "Percepat akses Remote Public (Edge Cache /luci-static/*, direct QUIC, & cek update manual)."
+  "changelog": "Tailscale Auto-Watchdog (multi-layer), status cek terakhir di UI, & dukungan bahasa Inggris/Indonesia (ID/EN)."
 }
