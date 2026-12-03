@@ -1,5 +1,5 @@
 {
-  "version": "1.0.6",
+  "version": "1.0.5",
   "ipk_url": "https://github.com/lutfiwidianto/luci-app-remote-pro/raw/main/luci-app-remote-pro_1.0.0_aarch64_generic.ipk",
-  "changelog": "Tambahkan tombol Tip / Ko-fi (https://ko-fi.com/lutfiwidianto) di UI & README."
+  "changelog": "Tailscale Auto-Watchdog, status cek terakhir, multi-bahasa ID/EN/ZH/DE/FR/ES & tombol Tip Ko-fi."
 }
