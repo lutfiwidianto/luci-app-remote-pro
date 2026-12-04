@@ -1,15 +1,24 @@
 # Remote Access Pro `v1.0.5` for OpenWrt (`aarch64_generic`)
 
+> **Access your OpenWrt / STB router from anywhere — even behind CGNAT / Orbit / 4G / Starlink with no Public IP!**
+> - 🛡️ **Tailscale VPN — 100% FREE Forever:** Encrypted private remote access to LuCI, SSH, LAN devices & Exit Node.
+> - 🌐 **Remote Public HTTPS — 2-Day FREE Trial:** Open your router from any browser (`https://yourname.wush.my.id`) **without installing any VPN app**.
+
 🌐 **Select Language:**
 [English](#english) · [Bahasa Indonesia](#bahasa-indonesia) · [中文](#%E4%B8%AD%E6%96%87) · [Deutsch](#deutsch) · [Français](#fran%C3%A7ais) · [Español](#espa%C3%B1ol) · [Italiano](#italiano) · [Português](#portugu%C3%AAs) · [Nederlands](#nederlands)
 
-☕ **[Support / Donate (Ko-fi)](https://ko-fi.com/lutfiwidianto)** · 💬 **[Telegram Admin (@widianto_lutfi)](https://t.me/widianto_lutfi)** · 📢 **[Community (@openwrt_apps)](https://t.me/openwrt_apps)**
+☕ **[Support [Donate] (Ko-fi)](https://ko-fi.com/lutfiwidianto)** · 💬 **[Telegram Admin (@widianto_lutfi)](https://t.me/widianto_lutfi)** · 📢 **[Community (@openwrt_apps)](https://t.me/openwrt_apps)**
 
 ---
 
 ## English
 
-**Remote Access Pro** is a LuCI WebUI package for **OpenWrt (`aarch64_generic` / ARM64)** to manage **Tailscale VPN** and **Remote Public HTTPS** from one clean screen — designed for routers behind CGNAT or without a public IP.
+**Remote Access Pro** solves the #1 problem for OpenWrt users behind CGNAT: **how to remotely manage your router from outside your home network** — with **two flexible modes** in one clean LuCI screen:
+
+| Mode | Cost | How It Works | Best For |
+|---|---|---|---|
+| 🛡️ **Tailscale VPN** | **FREE Forever** | Private encrypted mesh VPN (install Tailscale app on phone/PC). Full access to LuCI, LAN subnets, & Exit Node. | Personal / daily free remote access with zero subscription |
+| 🌐 **Remote Public HTTPS** | **2-Day FREE Trial** *(then from `$3`/mo)* | Instant custom HTTPS URL (`https://yourname.wush.my.id`, `.owrtku.my.id`, `.wrtku.my.id`) — **no VPN app needed**. | Sharing access or opening LuCI / `ttyd` Terminal from any browser anywhere |
 
 ### Key Features
 - **Tailscale Management:** Start/Stop/Restart/Logout/Update, view Tailscale IP & latest version check, configure UDP port, firewall mode (`nftables` / `iptables`), custom hostname, Exit Node, Expose LAN Subnets, Accept Routes/DNS, Headscale/Auth Key, and live logs.
@@ -42,7 +51,12 @@ Open **Services → Remote Access** in LuCI after installation.
 
 ## Bahasa Indonesia
 
-**Remote Access Pro** adalah paket LuCI untuk **OpenWrt (`aarch64_generic` / ARM64)** guna mengelola **Tailscale VPN** dan **Remote Public HTTPS** dalam satu halaman — cocok untuk router/STB di balik CGNAT atau tanpa IP Public.
+**Remote Access Pro** hadir untuk mengatasi masalah utama pengguna OpenWrt / STB di balik CGNAT (Orbit, 4G/5G, IndiHome/Biznet tanpa IP Public): **mengakses router dari luar rumah dengan mudah** lewat **2 pilihan mode** dalam satu layar LuCI:
+
+| Mode | Biaya | Cara Kerja | Cocok Untuk |
+|---|---|---|---|
+| 🛡️ **Tailscale VPN** | **GRATIS Selamanya** | Jaringan VPN pribadi terenkripsi (cukup install aplikasi Tailscale di HP/PC). Bisa akses LuCI, perangkat LAN, & Exit Node. | Remote pribadi harian **gratis tanpa biaya sewa** |
+| 🌐 **Remote Public HTTPS** | **Trial 2 Hari GRATIS** *(lalu mulai `Rp 5.000`/bln)* | Dapat link HTTPS khusus (`https://namamu.wush.my.id`, `.owrtku.my.id`, `.wrtku.my.id`) — **bisa dibuka di browser tanpa aplikasi VPN**. | Akses cepat dari HP/browser mana pun atau dibagikan ke teknisi/klien |
 
 ### Fitur Utama
 - **Manajemen Tailscale Lengkap:** Start/Stop/Restart/Logout/Update, cek IP & versi terbaru, atur Port UDP, Firewall (`nftables` / `iptables`), Hostname, Exit Node, Expose Subnet LAN, Accept Routes/DNS, Headscale/Auth Key, dan log live.
