@@ -29,7 +29,7 @@
 
 ### One-Line Terminal Install (OpenWrt)
 ```sh
-wget -qO /tmp/remote-pro.ipk "https://github.com/lutfiwidianto/luci-app-remote-pro/raw/main/luci-app-remote-pro_1.0.0_aarch64_generic.ipk" && opkg install --force-reinstall --force-overwrite /tmp/remote-pro.ipk && rm -f /tmp/remote-pro.ipk
+wget -qO /tmp/remote-pro.ipk "https://github.com/lutfiwidianto/luci-app-remote-pro/raw/main/luci-app-remote-pro_1.0.5_aarch64_generic.ipk" && opkg install --force-reinstall --force-overwrite /tmp/remote-pro.ipk && rm -f /tmp/remote-pro.ipk
 ```
 Open **Services → Remote Access** in LuCI after installation.
 
@@ -52,7 +52,7 @@ Open **Services → Remote Access** in LuCI after installation.
 
 ### Cara Install 1 Baris di Terminal OpenWrt
 ```sh
-wget -qO /tmp/remote-pro.ipk "https://github.com/lutfiwidianto/luci-app-remote-pro/raw/main/luci-app-remote-pro_1.0.0_aarch64_generic.ipk" && opkg install --force-reinstall --force-overwrite /tmp/remote-pro.ipk && rm -f /tmp/remote-pro.ipk
+wget -qO /tmp/remote-pro.ipk "https://github.com/lutfiwidianto/luci-app-remote-pro/raw/main/luci-app-remote-pro_1.0.5_aarch64_generic.ipk" && opkg install --force-reinstall --force-overwrite /tmp/remote-pro.ipk && rm -f /tmp/remote-pro.ipk
 ```
 Buka **Services → Remote Access** di LuCI setelah instalasi.
 
@@ -61,43 +61,43 @@ Buka **Services → Remote Access** di LuCI setelah instalasi.
 ## 中文
 在 **OpenWrt (`aarch64_generic`)** 中免费使用 **Tailscale VPN（永久免费）** 与 **Remote Public HTTPS（提供 2 天免费试用）**，支持 1–60 分钟自动看门狗、续费/更换域名/多域名，以及完整中文界面与日志翻译。
 ```sh
-wget -qO /tmp/remote-pro.ipk "https://github.com/lutfiwidianto/luci-app-remote-pro/raw/main/luci-app-remote-pro_1.0.0_aarch64_generic.ipk" && opkg install --force-reinstall --force-overwrite /tmp/remote-pro.ipk && rm -f /tmp/remote-pro.ipk
+wget -qO /tmp/remote-pro.ipk "https://github.com/lutfiwidianto/luci-app-remote-pro/raw/main/luci-app-remote-pro_1.0.5_aarch64_generic.ipk" && opkg install --force-reinstall --force-overwrite /tmp/remote-pro.ipk && rm -f /tmp/remote-pro.ipk
 ```
 
 ## Deutsch
 Verwalten Sie **Tailscale VPN (dauerhaft kostenlos)** & **Remote Public HTTPS (2 Tage gratis testen)** auf **OpenWrt (`aarch64_generic`)** — inkl. Auto-Watchdog (1–60 Min) & deutscher Benutzeroberfläche.
 ```sh
-wget -qO /tmp/remote-pro.ipk "https://github.com/lutfiwidianto/luci-app-remote-pro/raw/main/luci-app-remote-pro_1.0.0_aarch64_generic.ipk" && opkg install --force-reinstall --force-overwrite /tmp/remote-pro.ipk && rm -f /tmp/remote-pro.ipk
+wget -qO /tmp/remote-pro.ipk "https://github.com/lutfiwidianto/luci-app-remote-pro/raw/main/luci-app-remote-pro_1.0.5_aarch64_generic.ipk" && opkg install --force-reinstall --force-overwrite /tmp/remote-pro.ipk && rm -f /tmp/remote-pro.ipk
 ```
 
 ## Français
 Gérez **Tailscale VPN (gratuit à vie)** et **Remote Public HTTPS (essai gratuit 2 jours)** sur **OpenWrt (`aarch64_generic`)** — avec Auto-Watchdog (1–60 min) et interface complète en français.
 ```sh
-wget -qO /tmp/remote-pro.ipk "https://github.com/lutfiwidianto/luci-app-remote-pro/raw/main/luci-app-remote-pro_1.0.0_aarch64_generic.ipk" && opkg install --force-reinstall --force-overwrite /tmp/remote-pro.ipk && rm -f /tmp/remote-pro.ipk
+wget -qO /tmp/remote-pro.ipk "https://github.com/lutfiwidianto/luci-app-remote-pro/raw/main/luci-app-remote-pro_1.0.5_aarch64_generic.ipk" && opkg install --force-reinstall --force-overwrite /tmp/remote-pro.ipk && rm -f /tmp/remote-pro.ipk
 ```
 
 ## Español
 Administra **Tailscale VPN (gratis para siempre)** y **Remote Public HTTPS (prueba gratis de 2 días)** en **OpenWrt (`aarch64_generic`)** — con Auto-Watchdog (1–60 min) e interfaz en español.
 ```sh
-wget -qO /tmp/remote-pro.ipk "https://github.com/lutfiwidianto/luci-app-remote-pro/raw/main/luci-app-remote-pro_1.0.0_aarch64_generic.ipk" && opkg install --force-reinstall --force-overwrite /tmp/remote-pro.ipk && rm -f /tmp/remote-pro.ipk
+wget -qO /tmp/remote-pro.ipk "https://github.com/lutfiwidianto/luci-app-remote-pro/raw/main/luci-app-remote-pro_1.0.5_aarch64_generic.ipk" && opkg install --force-reinstall --force-overwrite /tmp/remote-pro.ipk && rm -f /tmp/remote-pro.ipk
 ```
 
 ## Italiano
 Gestisci **Tailscale VPN (gratis per sempre)** e **Remote Public HTTPS (prova gratuita 2 giorni)** su **OpenWrt (`aarch64_generic`)** — con Auto-Watchdog (1–60 min) e interfaccia in italiano.
 ```sh
-wget -qO /tmp/remote-pro.ipk "https://github.com/lutfiwidianto/luci-app-remote-pro/raw/main/luci-app-remote-pro_1.0.0_aarch64_generic.ipk" && opkg install --force-reinstall --force-overwrite /tmp/remote-pro.ipk && rm -f /tmp/remote-pro.ipk
+wget -qO /tmp/remote-pro.ipk "https://github.com/lutfiwidianto/luci-app-remote-pro/raw/main/luci-app-remote-pro_1.0.5_aarch64_generic.ipk" && opkg install --force-reinstall --force-overwrite /tmp/remote-pro.ipk && rm -f /tmp/remote-pro.ipk
 ```
 
 ## Português
 Gerencie **Tailscale VPN (grátis para sempre)** e **Remote Public HTTPS (teste grátis de 2 dias)** no **OpenWrt (`aarch64_generic`)** — com Auto-Watchdog (1–60 min) e interface em português.
 ```sh
-wget -qO /tmp/remote-pro.ipk "https://github.com/lutfiwidianto/luci-app-remote-pro/raw/main/luci-app-remote-pro_1.0.0_aarch64_generic.ipk" && opkg install --force-reinstall --force-overwrite /tmp/remote-pro.ipk && rm -f /tmp/remote-pro.ipk
+wget -qO /tmp/remote-pro.ipk "https://github.com/lutfiwidianto/luci-app-remote-pro/raw/main/luci-app-remote-pro_1.0.5_aarch64_generic.ipk" && opkg install --force-reinstall --force-overwrite /tmp/remote-pro.ipk && rm -f /tmp/remote-pro.ipk
 ```
 
 ## Nederlands
 Beheer **Tailscale VPN (altijd gratis)** en **Remote Public HTTPS (2 dagen gratis proberen)** op **OpenWrt (`aarch64_generic`)** — met Auto-Watchdog (1–60 min) en Nederlandse interface.
 ```sh
-wget -qO /tmp/remote-pro.ipk "https://github.com/lutfiwidianto/luci-app-remote-pro/raw/main/luci-app-remote-pro_1.0.0_aarch64_generic.ipk" && opkg install --force-reinstall --force-overwrite /tmp/remote-pro.ipk && rm -f /tmp/remote-pro.ipk
+wget -qO /tmp/remote-pro.ipk "https://github.com/lutfiwidianto/luci-app-remote-pro/raw/main/luci-app-remote-pro_1.0.5_aarch64_generic.ipk" && opkg install --force-reinstall --force-overwrite /tmp/remote-pro.ipk && rm -f /tmp/remote-pro.ipk
 ```
 
 ---
