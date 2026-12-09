@@ -32,6 +32,16 @@
 - **9-Language UI + Log Translator:** Full UI, Support/FAQ modals, placeholders, and log phrases translated into **English, Bahasa Indonesia, 中文, Deutsch, Français, Español, Italiano, Português, and Nederlands**.
 - **1-Click Per-Arch Updater:** Checks `version.json` and installs the exact `v1.0.6+` `.ipk` matching your router's architecture.
 
+### Guide: Which File Should I Pick? (Quick Check)
+> **Beginners:** You **do NOT need to pick manually** — just copy-paste the **One-Line Auto-Detect Install** below and the router selects the exact file automatically!
+>
+> Common confusion explained simply:
+> - **Modern Mini PC / N100 / J4125 / Proxmox VM (`x86_64` — 64-bit):** Pick **`x86_64`**. *(Almost all modern x86 OpenWrt PCs use 64-bit `x86_64`!)*
+> - **Very Old 32-bit PC / Thin Client (`x86` 32-bit):** Pick **`i386_pentium4`**. *(Only for legacy 32-bit Intel/AMD PCs, NOT for N100/STB/Orange Pi.)*
+> - **Orange Pi Zero H2+/H3 / RPi 2 (ARM 32-bit):** Pick **`arm_cortex-a7_neon-vfpv4`** *(ARM 32-bit, NOT x86)*.
+> - **Orange Pi Zero 2 / 2W / 3 / STB HG680P / B860H (ARM 64-bit):** Pick **`aarch64_cortex-a53`** or **`aarch64_generic`**.
+> - To double check manually on your router terminal, run: `opkg print-architecture` (and note: `.ipk` is for OpenWrt 21.02–24.10 using `opkg`; OpenWrt 25.12+ switched to `apk`).
+
 ### One-Line Auto-Detect Install (OpenWrt Terminal — All Devices)
 Run this single command on **any** OpenWrt device (`x86_64` Mini PC, Orange Pi Zero, STB ARM64, Raspberry Pi, MIPS, etc.) — it automatically detects `opkg` architecture and installs the matching `v1.0.6` package:
 ```sh
@@ -62,6 +72,18 @@ Kini tersedia build khusus untuk **semua tipe perangkat OpenWrt**:
 - **Router MIPS MT7621 / Xiaomi / Newifi** (`mipsel_24kc`) & **ath79 / TP-Link** (`mips_24kc`)
 - **RISC-V 64-bit** (`riscv64_riscv64`)
 
+### Panduan Pilih Tipe Device (Penting untuk Pemula!)
+> **Kalau bingung, cukup pakai "Cara Install 1 Baris (Otomatis)" di bawah!** Script akan mendeteksi sendiri tipe router Anda — **tidak perlu menebak atau pilih file manual**.
+>
+> Biar tidak tertukar antara **x86, 32-bit, dan ARM**:
+> - **Mini PC / Laptop / VM Modern (N100, J4125, J1900, Core i3/i5, Proxmox):** Ini pakai **64-bit (`x86_64`)** — **hampir semua Mini PC OpenWrt sekarang pakai `x86_64`**.
+> - **PC / Thin Client Jadul (`x86` 32-bit):** Pilih **`i386_pentium4`** *(khusus prosesor PC Intel/AMD 32-bit lawas, BUKAN untuk N100, STB, atau Orange Pi)*.
+> - **Orange Pi Zero Lama (OPiZ H2+/H3) / OPi One / RPi 2:** Ini pakai **ARM 32-bit (`arm_cortex-a7_neon-vfpv4`)**, **bukan** x86!
+> - **Orange Pi Zero 2 / 2W / 3:** Pakai **ARM 64-bit (`aarch64_cortex-a53`)**.
+> - **STB ARM64 (`HG680P`, `B860H`, `AX810`) / NanoPi R2S/R5S:** Pakai **ARM 64-bit (`aarch64_generic`)**.
+> - **Cara cek pasti lewat terminal router:** ketik `opkg print-architecture` (nama arsitektur akan muncul di baris paling bawah).  
+> - *Info versi OpenWrt:* File `.ipk` ini untuk OpenWrt **21.02 – 24.10 (`opkg`)**. OpenWrt **25.12+** sudah beralih ke package manager `apk` (`.apk`).
+
 ### Cara Install 1 Baris (Otomatis Deteksi Perangkat)
 Cukup tempel 1 perintah ini di terminal/SSH router OpenWrt Anda (otomatis mendeteksi apakah router Anda `x86_64`, `OPiZ`, `ARM64`, `MIPS`, dll.):
 ```sh
@@ -72,16 +94,16 @@ ARCH=$(opkg print-architecture | awk '/^arch /{print $2}' | grep -vE '^(all|noar
 
 | Tipe Device / Router | Arsitektur (`opkg`) | Perintah Install Manual |
 |---|---|---|
-| **Mini PC / N100 / J4125 / VM** | `x86_64` | `wget -qO /tmp/remote-pro.ipk "https://github.com/lutfiwidianto/luci-app-remote-pro/releases/download/v1.0.6/luci-app-remote-pro_1.0.6_x86_64.ipk" && opkg install --force-reinstall --force-overwrite /tmp/remote-pro.ipk && rm -f /tmp/remote-pro.ipk` |
-| **Orange Pi Zero (OPiZ H2+/H3) / RPi 2** | `arm_cortex-a7_neon-vfpv4` | `wget -qO /tmp/remote-pro.ipk "https://github.com/lutfiwidianto/luci-app-remote-pro/releases/download/v1.0.6/luci-app-remote-pro_1.0.6_arm_cortex-a7_neon-vfpv4.ipk" && opkg install --force-reinstall --force-overwrite /tmp/remote-pro.ipk && rm -f /tmp/remote-pro.ipk` |
-| **Orange Pi Zero 2 / 2W / 3 / RPi 3** | `aarch64_cortex-a53` | `wget -qO /tmp/remote-pro.ipk "https://github.com/lutfiwidianto/luci-app-remote-pro/releases/download/v1.0.6/luci-app-remote-pro_1.0.6_aarch64_cortex-a53.ipk" && opkg install --force-reinstall --force-overwrite /tmp/remote-pro.ipk && rm -f /tmp/remote-pro.ipk` |
+| **Mini PC Modern 64-bit (N100 / J4125 / J1900 / VM)** | `x86_64` | `wget -qO /tmp/remote-pro.ipk "https://github.com/lutfiwidianto/luci-app-remote-pro/releases/download/v1.0.6/luci-app-remote-pro_1.0.6_x86_64.ipk" && opkg install --force-reinstall --force-overwrite /tmp/remote-pro.ipk && rm -f /tmp/remote-pro.ipk` |
+| **Orange Pi Zero Lama (OPiZ H2+/H3) / RPi 2 (ARM 32-bit)** | `arm_cortex-a7_neon-vfpv4` | `wget -qO /tmp/remote-pro.ipk "https://github.com/lutfiwidianto/luci-app-remote-pro/releases/download/v1.0.6/luci-app-remote-pro_1.0.6_arm_cortex-a7_neon-vfpv4.ipk" && opkg install --force-reinstall --force-overwrite /tmp/remote-pro.ipk && rm -f /tmp/remote-pro.ipk` |
+| **Orange Pi Zero 2 / 2W / 3 / RPi 3 (ARM 64-bit)** | `aarch64_cortex-a53` | `wget -qO /tmp/remote-pro.ipk "https://github.com/lutfiwidianto/luci-app-remote-pro/releases/download/v1.0.6/luci-app-remote-pro_1.0.6_aarch64_cortex-a53.ipk" && opkg install --force-reinstall --force-overwrite /tmp/remote-pro.ipk && rm -f /tmp/remote-pro.ipk` |
 | **STB ARM64 (HG680P, B860H, AX810) / NanoPi** | `aarch64_generic` | `wget -qO /tmp/remote-pro.ipk "https://github.com/lutfiwidianto/luci-app-remote-pro/releases/download/v1.0.6/luci-app-remote-pro_1.0.6_aarch64_generic.ipk" && opkg install --force-reinstall --force-overwrite /tmp/remote-pro.ipk && rm -f /tmp/remote-pro.ipk` |
 | **Raspberry Pi 4 / 5 / NanoPi R4S / OPi 5** | `aarch64_cortex-a72` | `wget -qO /tmp/remote-pro.ipk "https://github.com/lutfiwidianto/luci-app-remote-pro/releases/download/v1.0.6/luci-app-remote-pro_1.0.6_aarch64_cortex-a72.ipk" && opkg install --force-reinstall --force-overwrite /tmp/remote-pro.ipk && rm -f /tmp/remote-pro.ipk` |
 | **Router ARMv7 (Linksys WRT / Armada)** | `arm_cortex-a9_neon` | `wget -qO /tmp/remote-pro.ipk "https://github.com/lutfiwidianto/luci-app-remote-pro/releases/download/v1.0.6/luci-app-remote-pro_1.0.6_arm_cortex-a9_neon.ipk" && opkg install --force-reinstall --force-overwrite /tmp/remote-pro.ipk && rm -f /tmp/remote-pro.ipk` |
 | **Router IPQ806x (Netgear R7800 / EA8500)** | `arm_cortex-a15_neon-vfpv4` | `wget -qO /tmp/remote-pro.ipk "https://github.com/lutfiwidianto/luci-app-remote-pro/releases/download/v1.0.6/luci-app-remote-pro_1.0.6_arm_cortex-a15_neon-vfpv4.ipk" && opkg install --force-reinstall --force-overwrite /tmp/remote-pro.ipk && rm -f /tmp/remote-pro.ipk` |
 | **Router MT7621 (Xiaomi / Newifi D2)** | `mipsel_24kc` | `wget -qO /tmp/remote-pro.ipk "https://github.com/lutfiwidianto/luci-app-remote-pro/releases/download/v1.0.6/luci-app-remote-pro_1.0.6_mipsel_24kc.ipk" && opkg install --force-reinstall --force-overwrite /tmp/remote-pro.ipk && rm -f /tmp/remote-pro.ipk` |
 | **Router ath79 / TP-Link Archer C7** | `mips_24kc` | `wget -qO /tmp/remote-pro.ipk "https://github.com/lutfiwidianto/luci-app-remote-pro/releases/download/v1.0.6/luci-app-remote-pro_1.0.6_mips_24kc.ipk" && opkg install --force-reinstall --force-overwrite /tmp/remote-pro.ipk && rm -f /tmp/remote-pro.ipk` |
-| **Mini PC / Thin Client 32-bit** | `i386_pentium4` | `wget -qO /tmp/remote-pro.ipk "https://github.com/lutfiwidianto/luci-app-remote-pro/releases/download/v1.0.6/luci-app-remote-pro_1.0.6_i386_pentium4.ipk" && opkg install --force-reinstall --force-overwrite /tmp/remote-pro.ipk && rm -f /tmp/remote-pro.ipk` |
+| **PC / Thin Client Jadul (x86 32-bit)** | `i386_pentium4` | `wget -qO /tmp/remote-pro.ipk "https://github.com/lutfiwidianto/luci-app-remote-pro/releases/download/v1.0.6/luci-app-remote-pro_1.0.6_i386_pentium4.ipk" && opkg install --force-reinstall --force-overwrite /tmp/remote-pro.ipk && rm -f /tmp/remote-pro.ipk` |
 | **Board RISC-V 64-bit** | `riscv64_riscv64` | `wget -qO /tmp/remote-pro.ipk "https://github.com/lutfiwidianto/luci-app-remote-pro/releases/download/v1.0.6/luci-app-remote-pro_1.0.6_riscv64_riscv64.ipk" && opkg install --force-reinstall --force-overwrite /tmp/remote-pro.ipk && rm -f /tmp/remote-pro.ipk` |
 
 > **Catatan:** Jika firmware OpenWrt Anda masih polos, pastikan paket pendukung sudah terpasang: `opkg update && opkg install tailscale cloudflared ttyd`. Setelah selesai, buka menu **Services → Remote Access** di LuCI.
