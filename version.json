@@ -1,6 +1,6 @@
 {
   "version": "2.0.0",
-  "build_id": "20261210-0528",
+  "build_id": "20261210-0601",
   "ipk_url": "https://github.com/lutfiwidianto/luci-app-remote-pro/releases/download/v2.0.0/luci-app-remote-pro_2.0.0_aarch64_generic.ipk",
   "ipk_urls": {
     "aarch64_generic": "https://github.com/lutfiwidianto/luci-app-remote-pro/releases/download/v2.0.0/luci-app-remote-pro_2.0.0_aarch64_generic.ipk",
