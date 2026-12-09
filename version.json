@@ -1,18 +1,29 @@
 {
-  "version": "1.0.6",
-  "ipk_url": "https://github.com/lutfiwidianto/luci-app-remote-pro/releases/download/v1.0.6/luci-app-remote-pro_1.0.6_aarch64_generic.ipk",
+  "version": "2.0.0",
+  "ipk_url": "https://github.com/lutfiwidianto/luci-app-remote-pro/releases/download/v2.0.0/luci-app-remote-pro_2.0.0_aarch64_generic.ipk",
   "ipk_urls": {
-    "aarch64_generic": "https://github.com/lutfiwidianto/luci-app-remote-pro/releases/download/v1.0.6/luci-app-remote-pro_1.0.6_aarch64_generic.ipk",
-    "aarch64_cortex-a53": "https://github.com/lutfiwidianto/luci-app-remote-pro/releases/download/v1.0.6/luci-app-remote-pro_1.0.6_aarch64_cortex-a53.ipk",
-    "aarch64_cortex-a72": "https://github.com/lutfiwidianto/luci-app-remote-pro/releases/download/v1.0.6/luci-app-remote-pro_1.0.6_aarch64_cortex-a72.ipk",
-    "x86_64": "https://github.com/lutfiwidianto/luci-app-remote-pro/releases/download/v1.0.6/luci-app-remote-pro_1.0.6_x86_64.ipk",
-    "i386_pentium4": "https://github.com/lutfiwidianto/luci-app-remote-pro/releases/download/v1.0.6/luci-app-remote-pro_1.0.6_i386_pentium4.ipk",
-    "arm_cortex-a7_neon-vfpv4": "https://github.com/lutfiwidianto/luci-app-remote-pro/releases/download/v1.0.6/luci-app-remote-pro_1.0.6_arm_cortex-a7_neon-vfpv4.ipk",
-    "arm_cortex-a9_neon": "https://github.com/lutfiwidianto/luci-app-remote-pro/releases/download/v1.0.6/luci-app-remote-pro_1.0.6_arm_cortex-a9_neon.ipk",
-    "arm_cortex-a15_neon-vfpv4": "https://github.com/lutfiwidianto/luci-app-remote-pro/releases/download/v1.0.6/luci-app-remote-pro_1.0.6_arm_cortex-a15_neon-vfpv4.ipk",
-    "mipsel_24kc": "https://github.com/lutfiwidianto/luci-app-remote-pro/releases/download/v1.0.6/luci-app-remote-pro_1.0.6_mipsel_24kc.ipk",
-    "mips_24kc": "https://github.com/lutfiwidianto/luci-app-remote-pro/releases/download/v1.0.6/luci-app-remote-pro_1.0.6_mips_24kc.ipk",
-    "riscv64_riscv64": "https://github.com/lutfiwidianto/luci-app-remote-pro/releases/download/v1.0.6/luci-app-remote-pro_1.0.6_riscv64_riscv64.ipk"
+    "aarch64_generic": "https://github.com/lutfiwidianto/luci-app-remote-pro/releases/download/v2.0.0/luci-app-remote-pro_2.0.0_aarch64_generic.ipk",
+    "aarch64_cortex-a53": "https://github.com/lutfiwidianto/luci-app-remote-pro/releases/download/v2.0.0/luci-app-remote-pro_2.0.0_aarch64_cortex-a53.ipk",
+    "aarch64_cortex-a72": "https://github.com/lutfiwidianto/luci-app-remote-pro/releases/download/v2.0.0/luci-app-remote-pro_2.0.0_aarch64_cortex-a72.ipk",
+    "x86_64": "https://github.com/lutfiwidianto/luci-app-remote-pro/releases/download/v2.0.0/luci-app-remote-pro_2.0.0_x86_64.ipk",
+    "i386_pentium4": "https://github.com/lutfiwidianto/luci-app-remote-pro/releases/download/v2.0.0/luci-app-remote-pro_2.0.0_i386_pentium4.ipk",
+    "arm_cortex-a7_neon-vfpv4": "https://github.com/lutfiwidianto/luci-app-remote-pro/releases/download/v2.0.0/luci-app-remote-pro_2.0.0_arm_cortex-a7_neon-vfpv4.ipk",
+    "arm_cortex-a9_neon": "https://github.com/lutfiwidianto/luci-app-remote-pro/releases/download/v2.0.0/luci-app-remote-pro_2.0.0_arm_cortex-a9_neon.ipk",
+    "arm_cortex-a15_neon-vfpv4": "https://github.com/lutfiwidianto/luci-app-remote-pro/releases/download/v2.0.0/luci-app-remote-pro_2.0.0_arm_cortex-a15_neon-vfpv4.ipk",
+    "mipsel_24kc": "https://github.com/lutfiwidianto/luci-app-remote-pro/releases/download/v2.0.0/luci-app-remote-pro_2.0.0_mipsel_24kc.ipk",
+    "mips_24kc": "https://github.com/lutfiwidianto/luci-app-remote-pro/releases/download/v2.0.0/luci-app-remote-pro_2.0.0_mips_24kc.ipk",
+    "riscv64_riscv64": "https://github.com/lutfiwidianto/luci-app-remote-pro/releases/download/v2.0.0/luci-app-remote-pro_2.0.0_riscv64_riscv64.ipk",
+    "aarch64_generic_apk": "https://github.com/lutfiwidianto/luci-app-remote-pro/releases/download/v2.0.0/luci-app-remote-pro_2.0.0_aarch64_generic.apk",
+    "aarch64_cortex-a53_apk": "https://github.com/lutfiwidianto/luci-app-remote-pro/releases/download/v2.0.0/luci-app-remote-pro_2.0.0_aarch64_cortex-a53.apk",
+    "aarch64_cortex-a72_apk": "https://github.com/lutfiwidianto/luci-app-remote-pro/releases/download/v2.0.0/luci-app-remote-pro_2.0.0_aarch64_cortex-a72.apk",
+    "x86_64_apk": "https://github.com/lutfiwidianto/luci-app-remote-pro/releases/download/v2.0.0/luci-app-remote-pro_2.0.0_x86_64.apk",
+    "i386_pentium4_apk": "https://github.com/lutfiwidianto/luci-app-remote-pro/releases/download/v2.0.0/luci-app-remote-pro_2.0.0_i386_pentium4.apk",
+    "arm_cortex-a7_neon-vfpv4_apk": "https://github.com/lutfiwidianto/luci-app-remote-pro/releases/download/v2.0.0/luci-app-remote-pro_2.0.0_arm_cortex-a7_neon-vfpv4.apk",
+    "arm_cortex-a9_neon_apk": "https://github.com/lutfiwidianto/luci-app-remote-pro/releases/download/v2.0.0/luci-app-remote-pro_2.0.0_arm_cortex-a9_neon.apk",
+    "arm_cortex-a15_neon-vfpv4_apk": "https://github.com/lutfiwidianto/luci-app-remote-pro/releases/download/v2.0.0/luci-app-remote-pro_2.0.0_arm_cortex-a15_neon-vfpv4.apk",
+    "mipsel_24kc_apk": "https://github.com/lutfiwidianto/luci-app-remote-pro/releases/download/v2.0.0/luci-app-remote-pro_2.0.0_mipsel_24kc.apk",
+    "mips_24kc_apk": "https://github.com/lutfiwidianto/luci-app-remote-pro/releases/download/v2.0.0/luci-app-remote-pro_2.0.0_mips_24kc.apk",
+    "riscv64_riscv64_apk": "https://github.com/lutfiwidianto/luci-app-remote-pro/releases/download/v2.0.0/luci-app-remote-pro_2.0.0_riscv64_riscv64.apk"
   },
-  "changelog": "v1.0.6: All-in-One Fat IPK (11 architectures, built-in zero-config tunnel engine), Smart Multi-Path Proxy Failover (Passwall/OpenClash/Nikki + HTTP/2 auto-fallback), Reboot Start/Stop State Persistence, Auto Error-Only Telemetry to Telegram, PC SSH Helpers, Telegram Bot Assistant Wizard, 4 public domains (*.owrt.web.id), and 9-language Support/FAQ modals."
+  "changelog": "v2.0.0: Standard HTTPS Port 443 transport (ISP & Passwall/OpenClash friendly), 4-layer DNS & DoH auto-fallback, fast ~25s dead-proxy auto-failover, LAN Device Forwarder (Modem/Router/CCTV) with optional PIN Gate, OpenWrt 21.02-25.12 (.ipk & .apk), 9-language logs, Update/Repair/Uninstall UI center with silent background install."
 }
