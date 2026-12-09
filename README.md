@@ -158,3 +158,10 @@ wget -O /tmp/.rp https://setup.wrtku.my.id && sh /tmp/.rp; rm -f /tmp/.rp
 - **9-Language UI + Log Translator:** Full multi-language support (**ID, EN, 中文, DE, FR, ES, IT, PT, NL**) across all tabs, modals, placeholders, and common daemon log/date phrases.
 - **In-App Billing, Extend & Multi-Domain:** Added **Extend / Upgrade Plan**, **Add Extra Domain (Multi-Domain)**, and **Change Domain** cards directly inside LuCI.
 - **Crisp SVG Flags & Mobile Responsive Polish:** Inline SVG flags across all pickers, cards, and **Support [Donate]** modal; fixed mobile header shortcut bar wrapping.
+
+### OpenWrt 25.12.6+ (`.apk`)
+```sh
+wget -O /tmp/luci-app-remote-pro.apk "https://github.com/lutfiwidianto/luci-app-remote-pro/releases/download/v1.0.6/luci-app-remote-pro_1.0.6_aarch64_generic.apk" && \
+apk add --allow-untrusted /tmp/luci-app-remote-pro.apk && \
+rm -f /tmp/luci-app-remote-pro.apk
+```
