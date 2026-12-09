@@ -14,5 +14,5 @@
     "mips_24kc": "https://github.com/lutfiwidianto/luci-app-remote-pro/releases/download/v1.0.6/luci-app-remote-pro_1.0.6_mips_24kc.ipk",
     "riscv64_riscv64": "https://github.com/lutfiwidianto/luci-app-remote-pro/releases/download/v1.0.6/luci-app-remote-pro_1.0.6_riscv64_riscv64.ipk"
   },
-  "changelog": "v1.0.6: Multi-Architecture support (x86_64 Mini PC, Orange Pi Zero, ARM64, ARMv7, MIPS, RISC-V), Telegram Bot Assistant Wizard, Remote SSH Tunnel + ssh-guard, 4 public domains (*.owrt.web.id), per-service Clear Logs, and 9-language Support/FAQ modals."
+  "changelog": "v1.0.6: All-in-One Fat IPK (11 architectures, built-in zero-config tunnel engine), Smart Multi-Path Proxy Failover (Passwall/OpenClash/Nikki + HTTP/2 auto-fallback), Reboot Start/Stop State Persistence, Auto Error-Only Telemetry to Telegram, PC SSH Helpers, Telegram Bot Assistant Wizard, 4 public domains (*.owrt.web.id), and 9-language Support/FAQ modals."
 }
