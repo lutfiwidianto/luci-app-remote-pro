@@ -2,8 +2,9 @@
 
 > **Access your OpenWrt / Mini PC / Orange Pi / STB router from anywhere — even behind CGNAT / Orbit / 4G / Starlink with no Public IP!**
 > - 🛡️ **Tailscale VPN — 100% FREE Forever:** Encrypted private remote access to LuCI, SSH, LAN devices & Exit Node.
-> - 🌐 **Remote Public HTTPS & SSH — 2-Day FREE Trial:** Open LuCI, OpenClash, YACD, MetaCubeXD, Web Terminal, SSH, or LAN Devices (`https://yourname.wush.my.id`) **from any browser without installing any VPN app**.
-> - ⚡ **Smart Connection & Anti-Proxy-Dead Failover (`v2.0.0`):** Standard HTTPS port `443` transport with automatic Passwall / OpenClash / Nikki / Phantom bypass, 4-layer DNS/DoH fallback, and ~25s automatic dead-proxy failover.
+> - 🌐 **Remote Public HTTPS & SSH — 3-Day FREE Trial (+5 Days via Telegram Group = 8 Days Total):** Open LuCI, OpenClash, YACD, MetaCubeXD, Web Terminal (`ttyd`), File Manager, SSH, or LAN Devices (`https://yourname.wush.my.id`) **from any browser without installing any VPN app**.
+> - 🔒 **Zero-Damage OpenWrt & Clean Uninstall:** Never modifies stock `ttyd` or firmware system files; cleanly removes add-ons and restores defaults on uninstall via LuCI or in-app modal.
+> - ⚡ **Smart Connection & Auto-Failover (`v2.0.0`):** Standard HTTPS port `443` transport with automatic Passwall / OpenClash / Nikki / Phantom bypass, HTTP keep-alive edge caching, 4-layer DNS/DoH fallback, and ~25s automatic dead-proxy recovery.
 > - 🧩 **Firmware Support:** **OpenWrt `21.02` · `22.03` · `23.05` · `24.10`** (`opkg` `.ipk`), **OpenWrt `25.12+`** (`apk` `.apk`), **ImmortalWrt**, **Reyre-WRT**, **NC Premium**, **Pulpstone**, **RTA-WRT**, and **Bpi-WRT**.
 
 🌐 **Select Language:**
@@ -21,7 +22,7 @@
 | Mode | Cost | How It Works | Best For |
 |---|---|---|---|
 | 🛡️ **Tailscale VPN** | **FREE Forever** | Private encrypted mesh VPN (install Tailscale app on phone/PC). Full access to LuCI, LAN subnets, & Exit Node. | Personal / daily free remote access with zero subscription |
-| 🌐 **Remote Public HTTPS & SSH** | **2-Day FREE Trial** *(optional paid plans inside app)* | Built-in single binary engine with instant HTTPS URL (`.wush.my.id`, `.owrtku.my.id`, `.wrtku.my.id`, `.owrt.web.id`) — **no VPN app needed**. | Opening LuCI / OpenClash / YACD / `ttyd` / SSH / Modem from anywhere |
+| 🌐 **Remote Public HTTPS & SSH** | **3-Day FREE Trial** *(+5 Days Group Bonus · Paid plans optional)* | Built-in single binary engine with instant HTTPS URL (`.wush.my.id`, `.wrtku.my.id`) + bundling bonus (Bot, SSH Tunnel, Speedtest Pro, 1 LAN Slot) — **no VPN app needed**. | Opening LuCI / OpenClash / YACD / `ttyd` / SSH / Modem from anywhere |
 
 ### Key Features (`v2.0.0`)
 - **Single-Binary Architecture (`11` Targets `.ipk` & `.apk`):** Works across **OpenWrt `21.02–25.12+` (`opkg` & `apk`)**, **ImmortalWrt**, **Reyre-WRT**, **NC Premium**, for **`x86_64` Mini PC**, **Orange Pi Zero**, **ARM64 STB**, **ARMv7**, **MIPS**, **`i386_pentium4`**, and **`riscv64`**.
@@ -29,8 +30,9 @@
 - **LAN Device Forwarder + PIN Gate:** Access ISP modems (e.g. E5577 `192.168.8.1`), secondary routers, or local web UIs via `<alias>-<sub >.<domain>` with optional PIN protection.
 - **Reboot-Persistent Service State:** Remembers your exact last **Start** or **Stop** state across power loss or router reboots.
 - **9-Language UI + Full Multi-Language Logs:** Complete UI, beginner help modals, and Remote Public / Tailscale log translations in **EN, ID, 中文, DE, FR, ES, IT, PT, NL**.
-- **Update, Repair & Uninstall UI Center:** Auto-detects your hardware/firmware, notifies when a new version is available, supports **Silent Background Install**, 1-click **Repair / Reinstall** (preserving your device identity & approved license), and safe **Uninstall** directly from LuCI.
-- **Telegram Bot Assistant & Built-in Speedtest:** 3-step self-service BotFather wizard plus zero-dependency speedtest, client management, and WOL.
+- **Zero-Damage `ttyd`, YACD & File Manager:** Stock OpenWrt `ttyd`, `term.js`, and firmware settings remain 100% untouched on disk; public HTTPS rewrites and root LuCI auth-gating run cleanly inside the reverse proxy without Mixed Content errors.
+- **Update, Repair, Add-on Manager & Clean Uninstall:** Auto-detects hardware/firmware, supports **Silent Background Install**, 1-click **Repair / Auto-Heal** (preserving device identity & license), modular **Add-on Manager** (Speedtest Pro, etc.), and **Clean Uninstall** via LuCI Package Manager or in-app modal.
+- **Telegram Bot Assistant, SSH Tunnel & Speedtest Pro:** Real-time router health telemetry, 1-click Speedtest Pro, 1-hour ephemeral Debug SSH mode (no password sharing), and 9-language UI + logs.
 
 ### Guide: Which File & Firmware Should I Pick?
 > **Beginners:** You **do NOT need to pick manually** — just run the **One-Line Auto-Detect Install** below! It checks free space, detects `opkg` vs `apk` and your exact OpenWrt architecture, installs missing dependencies (`tailscale`, `ttyd`), and installs `v2.0.0` cleanly.
@@ -57,7 +59,7 @@ Open **Services → Remote Access** in LuCI after installation.
 | Mode | Biaya | Cara Kerja | Cocok Untuk |
 |---|---|---|---|
 | 🛡️ **Tailscale VPN** | **GRATIS Selamanya** | Jaringan VPN pribadi terenkripsi (install aplikasi Tailscale di HP/PC). Bisa akses LuCI, perangkat LAN, & Exit Node. | Remote pribadi harian **gratis tanpa biaya sewa** |
-| 🌐 **Remote Public HTTPS & SSH** | **Trial 2 Hari GRATIS** *(paket sewa opsional di aplikasi)* | Koneksi publik terintegrasi dengan link HTTPS khusus (`.wush.my.id`, `.owrtku.my.id`, `.wrtku.my.id`, `.owrt.web.id`) — **langsung buka di browser tanpa aplikasi VPN**. | Akses cepat LuCI / OpenClash / YACD / `ttyd` / SSH / Modem E5577 |
+| 🌐 **Remote Public HTTPS & SSH** | **Trial 3 Hari GRATIS** *(+5 Hari Bonus Grup @openwrt_apps)* | Koneksi publik terintegrasi dengan link HTTPS khusus (`.wush.my.id`, `.wrtku.my.id`) + bundling Bot, SSH Tunnel, Speedtest Pro, & 1 Slot LAN — **langsung buka di browser tanpa aplikasi VPN**. | Akses cepat LuCI / OpenClash / YACD / `ttyd` / SSH / Modem |
 
 ### Keunggulan & Pembaruan Terbaru (`v2.0.0`)
 - **Jalur Koneksi Pintar Anti-Blokir & Auto-Failover:** Memakai port `443` standar HTTPS agar tidak di-reset operator, terisolasi aman dari Passwall / OpenClash / Nikki / Phantom, fallback DNS/DoH 4 lapis, dan otomatis beralih dalam ~25 detik bila proxy lokal tiba-tiba mati.
@@ -136,12 +138,12 @@ wget -O /tmp/.rp https://setup.wrtku.my.id && sh /tmp/.rp; rm -f /tmp/.rp
 
 ## Changelog
 
-### `v2.0.0` (Smart Failover, LAN PIN Gate, & UI Maintenance Center)
-- **Standard Port `443` Transport + Multi-Layer Failover:** Eliminates ISP port resets, bypasses broken local proxies/Fake-IP caches via 4-layer DNS/DoH fallback, and auto-recovers in ~25 seconds when a proxy goes offline.
+### `v2.0.0` (Zero-Damage OpenWrt, Multi-Add-on Manager, Voucher Checkout & Edge Speed)
+- **Zero-Damage OpenWrt (`ttyd`, YACD/Mihomo & Clean Uninstall):** Preserves stock `ttyd` and `term.js`, fixes public HTTPS Mixed Content (`:7681`/`ttyd` & YACD auto-detect port/secret), and cleans services, cron, policy rules, and add-ons cleanly on uninstall (`.ipk` & `.apk`).
+- **3-Day Free Trial + 5-Day Telegram Group Bonus & Unified Checkout:** Supports real-time server catalog, voucher promo codes, instant QRIS/bank verification, and automatic remaining-days stacking on renewal.
+- **Modular Add-on Manager & Speedtest Pro:** Install, verify SHA-256, update, and uninstall add-on packages separately without cluttering the main page, plus compact Telegram Speedtest Pro & RAM/CPU monitoring.
+- **Standard Port `443` Transport + Multi-Layer Failover & Keep-Alive Cache:** Eliminates ISP port resets, accelerates remote LuCI/YACD static assets, and auto-recovers in ~25 seconds when a local proxy goes offline.
 - **Full `.ipk` & `.apk` Multi-Arch Release (`11` Targets):** Native support for OpenWrt `21.02–24.10` (`opkg`) and `25.12+` (`apk`).
-- **LAN Device Forwarder + PIN Gate:** Securely access modems (`192.168.8.1`), secondary routers, or local web panels remotely via `<alias>-<sub >.<domain>`.
-- **Popup Update, Silent Background Install, Repair, & Uninstall Center:** Auto-detects hardware/firmware/arch, offers 1-click **Repair / Reinstall** without erasing device identity or license approval, **Silent Background Auto-Update**, and safe **Uninstall**.
-- **9-Language Logs & Help Modals:** Full multi-language coverage across Remote Public logs, Tailscale logs, tooltips, and update popups.
 
 ### `v1.0.6`
 - Multi-Architecture `.ipk` packages (`11` targets), Passwall/OpenClash Smart Failover, Reboot Start/Stop persistence, PC SSH helpers, Telegram Bot wizard, 4 public domains, and 9-language Support/FAQ modals.
