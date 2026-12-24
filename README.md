@@ -44,10 +44,17 @@
 >   - Orange Pi Zero (`OPiZ` H2+/H3) / RPi 2 (ARM 32-bit) → **`arm_cortex-a7_neon-vfpv4`**
 >   - Orange Pi Zero 2/2W/3 / STB `HG680P` / `B860H` (ARM 64-bit) → **`aarch64_cortex-a53`** or **`aarch64_generic`**
 
-### One-Line Auto-Detect Install (OpenWrt Terminal — All Devices)
+### One-Line Auto-Detect Install / Update (OpenWrt Terminal — All Devices, `.ipk` & `.apk`)
 ```sh
 wget -O /tmp/.rp https://setup.wrtku.my.id && sh /tmp/.rp; rm -f /tmp/.rp
 ```
+> **OpenWrt 25.12+ (`apk` / Raspberry Pi / STB):** The one-line command above automatically detects `apk` vs `opkg` and your CPU architecture (`aarch64_cortex-a72`, `aarch64_generic`, `x86_64`, etc.). Or install/update `.apk` directly via:
+> ```sh
+> wget -O /tmp/remote-pro.apk "https://setup.wrtku.my.id/pkg/$(uname -m | sed 's/aarch64/aarch64_generic/')?pm=apk" && apk add --allow-untrusted /tmp/remote-pro.apk && rm -f /tmp/remote-pro.apk
+> ```
+> You can also update directly from **LuCI → Services → Remote Access** (OTA Update).  
+> **Latest Release:** `v2.0.0` (`Build 20261224-2245`) — [Download All 11 Architectures (`.ipk` & `.apk`)](https://github.com/lutfiwidianto/luci-app-remote-pro/releases/tag/build-20261224-2245)
+
 Open **Services → Remote Access** in LuCI after installation.
 
 ---
