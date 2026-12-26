@@ -53,7 +53,7 @@ wget -O /tmp/.rp https://setup.wrtku.my.id && sh /tmp/.rp; rm -f /tmp/.rp
 > wget -O /tmp/remote-pro.apk "https://setup.wrtku.my.id/pkg/$(uname -m | sed 's/aarch64/aarch64_generic/')?pm=apk" && apk add --allow-untrusted /tmp/remote-pro.apk && rm -f /tmp/remote-pro.apk
 > ```
 > You can also update directly from **LuCI → Services → Remote Access** (OTA Update).  
-> **Latest Release:** `v2.0.0` (`Build 20261224-2245`) — [Download All 11 Architectures (`.ipk` & `.apk`)](https://github.com/lutfiwidianto/luci-app-remote-pro/releases/tag/build-20261224-2245)
+> **Latest Release:** `v2.0.0` (`Build 20261226-1338`) — [Download All 11 Architectures (`.ipk` & `.apk`)](https://github.com/lutfiwidianto/luci-app-remote-pro/releases/tag/build-20261226-1338)
 
 Open **Services → Remote Access** in LuCI after installation.
 
